@@ -26,6 +26,7 @@ requirements = python3,kivy,pyjnius,colorama
 # (list) Supported orientations
 # Valid options are: landscape, portrait, portrait-reverse, landscape-reverse, or all
 orientation = all
+android.build_tools = 33.0.2
 
 #
 # OSX Specific
