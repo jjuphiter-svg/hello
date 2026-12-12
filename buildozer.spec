@@ -21,7 +21,9 @@ version = 0.1
 
 # (list) Application requirements
 # comma separated e.g. requirements = sqlite3,kivy,base64
-requirements = python3,kivy,pyjnius,colorama
+# requirements = python3,kivy,pyjnius,colorama
+requirements = python3==3.11.9,hostpython3==3.11.9,kivy,pyjnius,colorama
+
 
 # (list) Supported orientations
 # Valid options are: landscape, portrait, portrait-reverse, landscape-reverse, or all
