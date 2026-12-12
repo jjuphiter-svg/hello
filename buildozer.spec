@@ -11,7 +11,7 @@ package.domain = org.ian.server
 
 # (str) Source code where the main.py live
 # Change this to ./nai ONLY if main.py is inside a folder named "nai"
-source.dir = .
+source.dir = ./
 
 # (list) Source files to include (leave empty to include all the files)
 source.include_exts = py,png,jpg,kv,atlas,ico,pem
